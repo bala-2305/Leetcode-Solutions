@@ -6,15 +6,30 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0575-distribute-candies](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0575-distribute-candies) |
 | [3731-find-missing-elements](https://github.com/bala-2305/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0575-distribute-candies](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0575-distribute-candies) |
 | [3731-find-missing-elements](https://github.com/bala-2305/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [3731-find-missing-elements](https://github.com/bala-2305/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
