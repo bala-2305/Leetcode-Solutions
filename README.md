@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
+| [0372-super-pow](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0372-super-pow) |
 ## Binary Search
 |  |
 | ------- |
@@ -46,4 +47,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0071-simplify-path](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0071-simplify-path) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0372-super-pow) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
