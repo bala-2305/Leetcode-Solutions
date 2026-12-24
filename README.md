@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0171-excel-sheet-column-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0372-super-pow](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0372-super-pow) |
 ## Binary Search
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0071-simplify-path](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0071-simplify-path) |
+| [0171-excel-sheet-column-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
 ## Stack
 |  |
 | ------- |
