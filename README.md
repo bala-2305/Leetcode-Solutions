@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0575-distribute-candies](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0575-distribute-candies) |
 | [3731-find-missing-elements](https://github.com/bala-2305/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
@@ -31,5 +32,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
