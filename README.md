@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0575-distribute-candies](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0575-distribute-candies) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bala-2305/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3731-find-missing-elements](https://github.com/bala-2305/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/bala-2305/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0575-distribute-candies](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0575-distribute-candies) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bala-2305/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3731-find-missing-elements](https://github.com/bala-2305/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/bala-2305/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0071-simplify-path](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0071-simplify-path) |
 | [0171-excel-sheet-column-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bala-2305/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Stack
 |  |
 | ------- |
@@ -68,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/bala-2305/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bala-2305/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
