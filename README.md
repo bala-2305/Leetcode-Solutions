@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0290-word-pattern) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0575-distribute-candies](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0575-distribute-candies) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bala-2305/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0071-simplify-path](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0071-simplify-path) |
 | [0171-excel-sheet-column-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
+| [0290-word-pattern](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0290-word-pattern) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bala-2305/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Stack
 |  |
