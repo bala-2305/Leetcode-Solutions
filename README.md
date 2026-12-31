@@ -75,4 +75,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bala-2305/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/bala-2305/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
