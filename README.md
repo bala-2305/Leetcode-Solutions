@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0078-subsets) |
+| [0169-majority-element](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0575-distribute-candies](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0575-distribute-candies) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0575-distribute-candies](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0575-distribute-candies) |
@@ -25,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [3731-find-missing-elements](https://github.com/bala-2305/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
@@ -61,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0372-super-pow](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0372-super-pow) |
 ## Euler's Totient Function
 |  |
@@ -77,9 +81,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bala-2305/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Graph Theory
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/bala-2305/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/bala-2305/Leetcode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
